@@ -5,7 +5,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
 
-Portfólio pessoal de **Luiz Henrique Gomes** — Desenvolvedor de Software Júnior focado em automação de Agentes de IA com Python e Google Cloud Platform.
+Portfólio pessoal de **Luiz Henrique Gomes**, AI Developer: agentes de IA, automação e sistemas de backend com Python, Java e Google Cloud.
 
 🔗 **Site:** [lhgomes.dev.br](https://lhgomes.dev.br)
 
@@ -13,15 +13,17 @@ Portfólio pessoal de **Luiz Henrique Gomes** — Desenvolvedor de Software Jún
 
 ## Sobre
 
-Site estático de página única (single page), sem frameworks front-end e sem build step — só HTML, CSS e JavaScript puros. Alterna entre português e inglês via um sistema de i18n simples em JS.
+Site estático de página única, sem framework e sem build step: só HTML, CSS e JavaScript puros. Alterna entre
+português e inglês com um i18n próprio em JS (escolhe o idioma pelo navegador e lembra a escolha).
+
+O visual é um "caderno de professor": papel claro, tinta quase preta e uma caneta vermelha usada só onde um professor
+marcaria (anotação na margem, números das seções, o sublinhado do título). É uma referência à minha história: dei
+aula antes de virar dev.
 
 ## Stack
 
-- HTML5
-- CSS3 (variáveis nativas, sem pré-processador)
-- JavaScript (vanilla, sem dependências de build)
-- [Phosphor Icons](https://phosphoricons.com/) (via CDN)
-- Fontes: [Fira Code](https://fonts.google.com/specimen/Fira+Code) e [Inter](https://fonts.google.com/specimen/Inter) (Google Fonts)
+- HTML5, CSS3 (variáveis nativas, grid, `color-mix`) e JavaScript vanilla
+- Fontes: [Fraunces](https://fonts.google.com/specimen/Fraunces), [Inter](https://fonts.google.com/specimen/Inter) e [Fira Code](https://fonts.google.com/specimen/Fira+Code) (Google Fonts)
 
 ## Estrutura
 
@@ -32,6 +34,7 @@ Site estático de página única (single page), sem frameworks front-end e sem b
 │   └── style.css
 ├── js/
 │   └── script.js
+├── img/            capturas dos projetos em destaque
 ├── CNAME
 ├── LICENSE
 └── README.md

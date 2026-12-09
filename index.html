@@ -3,266 +3,189 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Luiz Henrique Gomes | Software Developer</title>
-<meta name="description" content="Portfólio de Luiz Henrique Gomes, Junior Software Developer especializado em agentes de IA e automação em Python e GCP.">
+<title>Luiz Henrique Gomes | AI Developer</title>
+<meta name="description" content="Luiz Henrique Gomes, AI Developer: AI agents, automation and backend systems with Python, Java and Google Cloud.">
+<meta property="og:title" content="Luiz Henrique Gomes | AI Developer">
+<meta property="og:description" content="AI agents, automation and backend systems with Python, Java and Google Cloud. Former teacher.">
+<meta property="og:image" content="https://lhgomes.dev.br/img/orangesentinel-alertas.png">
+<meta name="theme-color" content="#f5efe3">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
-<script src="https://unpkg.com/@phosphor-icons/web"></script>
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=3">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 </head>
 <body>
 
-<nav class="nav">
-  <div class="nav-inner">
-    <a href="#top" class="logo"><span class="accent">&lt;</span>LHG<span class="accent">/&gt;</span></a>
+<a class="skip-link" href="#conteudo" data-i18n="skip">Skip to content</a>
 
-    <div class="nav-links">
-      <a href="#about" data-i18n="navAbout">About</a>
-      <a href="#stack" data-i18n="navStack">Tech Stack</a>
-      <a href="#projects" data-i18n="navProjects">Projects</a>
-      <button id="langToggle" class="lang-btn">PT-BR</button>
-    </div>
-
-    <div class="nav-mobile-controls">
-      <button id="langToggleMobile" class="lang-btn">PT</button>
-      <button id="mobileMenuBtn" class="icon-btn" aria-label="Menu">
-        <i class="ph ph-list"></i>
-      </button>
-    </div>
-  </div>
-
-  <div id="mobileMenu" class="mobile-menu hidden">
+<header class="topbar">
+  <a href="#top" class="topbar-name">Luiz Henrique Gomes</a>
+  <nav class="topbar-nav" aria-label="Main">
+    <a href="#work" data-i18n="navWork">Work</a>
     <a href="#about" data-i18n="navAbout">About</a>
-    <a href="#stack" data-i18n="navStack">Tech Stack</a>
-    <a href="#projects" data-i18n="navProjects">Projects</a>
-  </div>
-</nav>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+    <button id="langToggle" class="lang-btn" type="button" aria-label="Ler em português">PT</button>
+  </nav>
+</header>
 
-<main id="top">
+<main id="conteudo">
 
-  <section id="hero" class="hero">
-    <h1>
-      <span data-i18n="heroGreeting">Hi there, I'm</span><br>
-      <span class="accent underline-draw">Luiz Henrique Gomes</span>
+  <section id="top" class="hero page">
+    <p class="margin-note" aria-hidden="true" data-i18n="heroNote">teaching is explaining until it makes sense. programming is the same trick.</p>
+    <p class="eyebrow" data-i18n="heroEyebrow">AI Developer at Gentrop · former teacher</p>
+    <h1 class="hero-title">
+      <span data-i18n="heroLine1">I build AI agents</span><br>
+      <span data-i18n="heroLine2">that</span>
+      <span class="pen">
+        <span data-i18n="heroLine3">explain themselves.</span>
+        <svg class="pen-stroke" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 14 C 60 6, 120 18, 180 10 S 270 6, 298 12"/></svg>
+      </span>
     </h1>
-    <h2 class="hero-role" data-i18n="heroRole">Junior Software Developer | Applied AI &amp; Automation</h2>
-    <p class="hero-bio" data-i18n="heroBio">I'm a junior software developer focused on applied AI and automation. I build AI agents and automate workflows with Python and GCP, and I like keeping things simpler than I found them.</p>
-
-    <div class="hero-actions">
-      <a href="https://www.linkedin.com/in/lhgomes/" target="_blank" rel="noopener" class="btn btn-primary">
-        <i class="ph-fill ph-linkedin-logo"></i> LinkedIn
-      </a>
-      <a href="https://github.com/lhgomesdev" target="_blank" rel="noopener" class="btn btn-secondary">
-        <i class="ph-fill ph-github-logo"></i> GitHub
-      </a>
-    </div>
+    <p class="hero-bio" data-i18n="heroBio">I work with generative AI in production: agents, MCP servers, LLM orchestration and RAG on Google Cloud. Before that, I taught programming logic, game development and English to more than 15 classes. I still design systems the way I planned lessons: the hard part decided by rules you can check, and every answer able to say <em>why</em>.</p>
+    <p class="hero-links">
+      <a href="https://www.linkedin.com/in/lhgomes/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/lhgomesdev" target="_blank" rel="noopener">GitHub ↗</a>
+    </p>
   </section>
 
-  <section id="about" class="section">
-    <div class="section-header">
-      <span class="section-label" aria-hidden="true">01</span>
-      <h2 data-i18n="aboutTitle">About Me</h2>
-    </div>
+  <section id="work" class="page section">
+    <h2 class="section-title"><span class="section-num" aria-hidden="true">1</span> <span data-i18n="workTitle">Selected work</span></h2>
 
-    <div class="about-grid">
+    <article class="case">
+      <div class="case-text">
+        <p class="case-kicker" data-i18n="osKicker">Fraud detection · group project, 2026</p>
+        <h3>OrangeSentinel</h3>
+        <p data-i18n="osDesc">A simulated digital bank with an anti-fraud engine that finds <strong>money mule accounts</strong> used in Pix scams. The engine builds the transfer network as a graph and gives each account a risk score from 0 to 100 that comes with its reasons, so an analyst can decide instead of trusting a black box.</p>
+        <dl class="facts">
+          <div><dt>0.96</dt><dd data-i18n="osFact1">recall on the simulator</dd></div>
+          <div><dt>1.00</dt><dd data-i18n="osFact2">precision on the simulator</dd></div>
+          <div><dt>4</dt><dd data-i18n="osFact3">services: auth, bank, engine, web</dd></div>
+        </dl>
+        <p class="case-stack">Java · Spring Boot · JGraphT · PostgreSQL · JWT RS256 · Vue 3</p>
+        <p class="case-links">
+          <a href="https://oranges-sentinel-frontend.onrender.com" target="_blank" rel="noopener" data-i18n="osLive">Live app ↗</a>
+          <a href="https://github.com/lhgomesdev/oranges-sentinel-motor" target="_blank" rel="noopener" data-i18n="osEngine">Engine code ↗</a>
+          <a href="https://github.com/cauaperin/oranges-sentinel" target="_blank" rel="noopener" data-i18n="osBank">Bank code ↗</a>
+        </p>
+        <p class="case-aside" data-i18n="osAside">The free hosting sleeps: the first visit can take about 3 minutes.</p>
+      </div>
+      <figure class="case-figure">
+        <img src="img/orangesentinel-alertas.png" width="566" height="340" loading="lazy" alt="OrangeSentinel analyst queue: each suspicious account shows its score and the reasons behind it" data-i18n-alt="osImgAlt">
+        <figcaption data-i18n="osCaption">The analyst queue: every alert says why the account looks like a mule.</figcaption>
+      </figure>
+    </article>
+
+    <article class="case">
+      <div class="case-text">
+        <p class="case-kicker" data-i18n="kycKicker">AI agent · compliance, 2026</p>
+        <h3>kyc-triage-agent</h3>
+        <p data-i18n="kycDesc">An agent that screens a new client for an audit firm (KYC/AML) and writes a preliminary opinion. The risk level is decided by plain, tested Python; the LLM only writes the text, and a final check rejects any text that contradicts the decision. Unavailable sources, namesakes and tampered evidence never pass as "low risk". Accepting a client stays a human decision.</p>
+        <dl class="facts">
+          <div><dt>12</dt><dd data-i18n="kycFact1">reference cases, edge cases included</dd></div>
+          <div><dt>200+</dt><dd data-i18n="kycFact2">automated tests, no network</dd></div>
+          <div><dt>0</dt><dd data-i18n="kycFact3">decisions made by the LLM</dd></div>
+        </dl>
+        <p class="case-stack">Python · Google ADK · Gemini · BigQuery · Cloud Storage · IAM</p>
+        <p class="case-links">
+          <a href="https://github.com/lhgomesdev/kyc-triage-agent" target="_blank" rel="noopener" data-i18n="kycCode">Code ↗</a>
+        </p>
+      </div>
+      <figure class="case-figure">
+        <pre class="terminal" aria-label="Summary printed by the demo"><code>CL-001 LEVE      GERENTE  não
+CL-002 MODERADO  SOCIO    não
+CL-003 ALTO      COMITE   SIM
+CL-004 PENDENTE  GERENTE  não  <span class="hl" data-i18n="kycHl1">← source down</span>
+CL-005 PENDENTE  GERENTE  não  <span class="hl" data-i18n="kycHl2">← namesake</span>
+CL-012 PENDENTE  GERENTE  não  <span class="hl" data-i18n="kycHl3">← evidence lies</span>
+
+pareceres com fato sem evidência: 0
+latência por triagem: mediana 3.8 ms</code></pre>
+        <figcaption data-i18n="kycCaption">Part of the demo output (in Portuguese, like the product). When in doubt, the agent escalates.</figcaption>
+      </figure>
+    </article>
+
+    <h2 class="section-title section-title--small"><span data-i18n="otherTitle">Other things I've built</span></h2>
+    <ul class="projects">
+      <li>
+        <a class="project-name" href="https://kauassilva.github.io/verbbo/" target="_blank" rel="noopener">Verbbo ↗</a>
+        <p data-i18n="verbboDesc">A teaching compiler that turns Portuguese sentences into Java, through lexing, parsing, semantic analysis and code generation. Group project for college.</p>
+        <span class="project-meta">Java · <a href="https://github.com/kauassilva/verbbo" target="_blank" rel="noopener">GitHub</a></span>
+      </li>
+      <li>
+        <a class="project-name" href="https://github.com/lhgomesdev/daggerheart-discord-bot" target="_blank" rel="noopener">daggerheart-discord-bot ↗</a>
+        <p data-i18n="botDesc">A Discord bot for my Daggerheart tabletop table: Hope and Fear rolls, a persistent Fear tracker, character sheets and encounters with autocomplete.</p>
+        <span class="project-meta">Node.js · discord.js</span>
+      </li>
+      <li>
+        <a class="project-name" href="https://pitagoras.lhgomes.dev.br" target="_blank" rel="noopener">PitagorasVirtual ↗</a>
+        <p data-i18n="pitagorasDesc">A digital version of the math board game "Pitágoras", with a timed solo mode and local multiplayer.</p>
+        <span class="project-meta">JavaScript · <a href="https://github.com/lhgomesdev/pitagorasVirtual" target="_blank" rel="noopener">GitHub</a></span>
+      </li>
+      <li>
+        <a class="project-name" href="https://finance.lhgomes.dev.br" target="_blank" rel="noopener">lhg-finance ↗</a>
+        <p data-i18n="financeDesc">A multi-user personal finance app with a dashboard, recurring expenses and login lockout.</p>
+        <span class="project-meta">Django · <a href="https://github.com/lhgomesdev/lhg-finance" target="_blank" rel="noopener">GitHub</a></span>
+      </li>
+      <li>
+        <a class="project-name" href="https://cassino.lhgomes.dev.br" target="_blank" rel="noopener">DiamondCasinoCalc ↗</a>
+        <p data-i18n="casinoDesc">A planning calculator for the Diamond Casino Heist in GTA Online. Built for my own crew.</p>
+        <span class="project-meta">JavaScript · <a href="https://github.com/lhgomesdev/DiamondCasinoCalc" target="_blank" rel="noopener">GitHub</a></span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="about" class="page section">
+    <h2 class="section-title"><span class="section-num" aria-hidden="true">2</span> <span data-i18n="aboutTitle">About</span></h2>
+    <div class="about">
       <div class="about-text">
-        <p data-i18n="aboutP1">I like understanding why an agent responds the way it does, trying different architectures, and writing down what I learn along the way.</p>
-
-        <ul class="about-list">
-          <li>
-            <i class="ph-fill ph-graduation-cap"></i>
-            <div>
-              <strong data-i18n="aboutEduTitle">B.S. in Computer Science</strong>
-              <span data-i18n="aboutEduDesc">Anhembi Morumbi University (Expected Nov 2027)</span>
-            </div>
-          </li>
-          <li>
-            <i class="ph-fill ph-briefcase"></i>
-            <div>
-              <strong data-i18n="aboutWorkTitle">Junior Software Developer</strong>
-              <span data-i18n="aboutWorkDesc">Currently working @ Gentrop</span>
-            </div>
-          </li>
-          <li>
-            <i class="ph-fill ph-robot"></i>
-            <div>
-              <strong data-i18n="aboutSpecTitle">Specialized in Applied AI</strong>
-              <span data-i18n="aboutSpecDesc">Building and automating AI agents with Python and GCP.</span>
-            </div>
-          </li>
-          <li>
-            <i class="ph-fill ph-chalkboard-teacher"></i>
-            <div>
-              <strong data-i18n="aboutTeachTitle">Development &amp; English Teacher</strong>
-              <span data-i18n="aboutTeachDesc">CNA+ (02/2024–04/2025), leading 15+ classes in programming logic, game dev and English</span>
-            </div>
-          </li>
-        </ul>
+        <p data-i18n="aboutP1">I like understanding why an agent answers the way it does, trying different architectures and writing down what I learn. Teaching left me with a habit: if I can't explain a system in two sentences, it isn't finished yet.</p>
+        <p data-i18n="aboutP2">I speak Portuguese (native), English (C1) and some Spanish (A2).</p>
       </div>
+      <ol class="timeline">
+        <li><span class="when" data-i18n="tl1When">now</span><strong data-i18n="tl1What">AI Developer, Gentrop</strong><span data-i18n="tl1Desc">Generative AI in production: MCP servers, agents, LLM orchestration and RAG on GCP.</span></li>
+        <li><span class="when">2024–2025</span><strong data-i18n="tl2What">Programming & English teacher, CNA+</strong><span data-i18n="tl2Desc">15+ classes in programming logic, game development and English.</span></li>
+        <li><span class="when" data-i18n="tl3When">until 2027</span><strong data-i18n="tl3What">B.S. Computer Science, Anhembi Morumbi</strong><span data-i18n="tl3Desc">Expected in the second half of 2027.</span></li>
+      </ol>
+    </div>
 
-      <div class="note-card">
-        <i class="ph-fill ph-note-pencil"></i>
-        <p class="note-comment" data-i18n="noteLabel">on my desk right now</p>
-        <div class="terminal-tags">
-          <span>Python</span>
-          <span>Google Cloud</span>
-          <span>Vertex AI</span>
-          <span>Gemini Enterprise</span>
-        </div>
-        <p class="note-comment note-comment--second" data-i18n="noteLabel2">off the clock</p>
-        <div class="terminal-tags">
-          <span data-i18n="noteGameDex">Pokémon Shield (dex grind &amp; shiny hunting)</span>
-        </div>
-      </div>
+    <div class="toolbox">
+      <h3 class="toolbox-title" data-i18n="toolsTitle">What I work with</h3>
+      <p><span class="toolbox-label" data-i18n="toolsAi">AI</span> Google ADK, Vertex AI, Gemini, MCP, LangGraph, RAG, prompt engineering</p>
+      <p><span class="toolbox-label" data-i18n="toolsCloud">Cloud & data</span> Google Cloud, BigQuery, Cloud Storage, PostgreSQL, SQLite</p>
+      <p><span class="toolbox-label" data-i18n="toolsCode">Code</span> Python, Java, JavaScript, SQL, Spring Boot, Django, FastAPI, Vue</p>
+      <p><span class="toolbox-label" data-i18n="toolsDesk">On my desk</span> <span data-i18n="toolsDeskText">Python and Google Cloud at work; Pokémon Shield (dex grind &amp; shiny hunting) off the clock.</span></p>
     </div>
   </section>
 
-  <section id="stack" class="section">
-    <div class="section-header">
-      <span class="section-label" aria-hidden="true">02</span>
-      <h2 data-i18n="stackTitle">Tech Stack &amp; Tools</h2>
-    </div>
-
-    <div class="stack-groups">
-      <div class="stack-group">
-        <h3><i class="ph-fill ph-code"></i> <span data-i18n="stackLang">Languages</span></h3>
-        <div class="tag-row">
-          <span>Python</span><span>Rust</span><span>JavaScript</span><span>Java</span><span>C++</span><span>SQL</span><span>HTML5</span><span>CSS3</span>
-        </div>
-      </div>
-
-      <div class="stack-group">
-        <h3><i class="ph-fill ph-cloud"></i> <span data-i18n="stackCloud">AI &amp; Cloud</span></h3>
-        <div class="tag-row">
-          <span>Google Cloud (GCP)</span><span>Vertex AI</span><span>Generative AI</span><span>Prompt Eng.</span><span>Google ADK</span>
-        </div>
-      </div>
-
-      <div class="stack-group">
-        <h3><i class="ph-fill ph-wrench"></i> <span data-i18n="stackTools">Tools &amp; VC</span></h3>
-        <div class="tag-row">
-          <span>Git</span><span>GitHub</span><span>Google Workspace</span>
-        </div>
-      </div>
-
-      <div class="stack-group">
-        <h3><i class="ph-fill ph-translate"></i> <span data-i18n="stackLangs">Languages</span></h3>
-        <div class="tag-row">
-          <span data-i18n="langPt">Portuguese (Native)</span>
-          <span data-i18n="langEn">English (C1)</span>
-          <span data-i18n="langEs">Spanish (A2)</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects" class="section">
-    <div class="section-header">
-      <span class="section-label" aria-hidden="true">03</span>
-      <h2 data-i18n="projectsTitle">Some Things I've Built</h2>
-    </div>
-    <p class="projects-desc" data-i18n="projectsDesc">A mix of things I use myself, things I built to practice, and things I built because they sounded fun.</p>
-
-    <div class="project-grid">
-      <div class="project-card" style="--project-accent:#818cf8; --project-bg:#111318; --project-text:#e5e7eb">
-        <div class="project-top">
-          <i class="ph ph-wallet"></i>
-          <a href="https://github.com/lhgomesdev/lhg-finance" target="_blank" rel="noopener" aria-label="Ver repositório no GitHub">
-            <i class="ph ph-github-logo"></i>
-          </a>
-        </div>
-        <h3>lhg-finance</h3>
-        <p data-i18n="proj3Desc">A personal finance tracker with support for multiple users. Built with Django, and I use it myself to keep track of my own spending.</p>
-        <div class="tag-row tag-row--mono">
-          <span>Django</span><span>SQLite</span><span>Chart.js</span>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-top">
-          <i class="ph ph-sword"></i>
-          <a href="https://github.com/lhgomesdev/daggerheart-discord-bot" target="_blank" rel="noopener" aria-label="Ver repositório no GitHub">
-            <i class="ph ph-github-logo"></i>
-          </a>
-        </div>
-        <h3>daggerheart-discord-bot</h3>
-        <p data-i18n="proj4Desc">A Discord bot for tabletop RPG sessions of Daggerheart: dice rolls, encounter management with autocomplete, character sheets, and a persistent Fear tracker.</p>
-        <div class="tag-row tag-row--mono">
-          <span>Node.js</span><span>discord.js</span>
-        </div>
-      </div>
-
-      <div class="project-card" data-project-url="https://pitagoras.lhgomes.dev.br" tabindex="0" role="link" aria-label="Abrir projeto PitagorasVirtual" style="--project-accent:#7C3AED; --project-bg:#FFF7E6; --project-text:#241B33">
-        <div class="project-top">
-          <i class="ph ph-dice-five"></i>
-          <a href="https://github.com/lhgomesdev/pitagorasVirtual" target="_blank" rel="noopener" aria-label="Ver repositório no GitHub">
-            <i class="ph ph-github-logo"></i>
-          </a>
-        </div>
-        <h3>PitagorasVirtual</h3>
-        <p data-i18n="proj1Desc">A digital adaptation of the "Pitágoras" board game. This mathematical party game features both Singleplayer and Local Multiplayer modes, focusing on engaging gameplay and dynamic interactions.</p>
-        <div class="tag-row tag-row--mono">
-          <span>Vanilla JS</span><span>HTML5</span><span>Tailwind CSS</span>
-        </div>
-      </div>
-
-      <div class="project-card" data-project-url="https://cassino.lhgomes.dev.br" tabindex="0" role="link" aria-label="Abrir projeto DiamondCasinoCalc" style="--project-accent:#F0C850; --project-bg:#F0C850; --project-text:#050505">
-        <div class="project-top">
-          <i class="ph ph-diamond"></i>
-          <a href="https://github.com/lhgomesdev/DiamondCasinoCalc" target="_blank" rel="noopener" aria-label="Ver repositório no GitHub">
-            <i class="ph ph-github-logo"></i>
-          </a>
-        </div>
-        <h3>DiamondCasinoCalc</h3>
-        <p data-i18n="proj2Desc">A utility calculator designed to optimize planning for the Diamond Casino Heist in Grand Theft Auto Online (GTAO). It demonstrates practical DOM manipulation and logic to help players calculate and maximize their in-game outcomes.</p>
-        <div class="tag-row tag-row--mono">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span>
-        </div>
-      </div>
-
-      <div class="project-card" data-project-url="https://kauassilva.github.io/verbbo/" tabindex="0" role="link" aria-label="Abrir projeto Verbbo" style="--project-accent:#E3B341; --project-bg:#171521; --project-text:#F4F1EA">
-        <div class="project-top">
-          <i class="ph ph-terminal-window"></i>
-          <a href="https://github.com/kauassilva/verbbo" target="_blank" rel="noopener" aria-label="Ver repositório no GitHub">
-            <i class="ph ph-github-logo"></i>
-          </a>
-        </div>
-        <h3>Verbbo</h3>
-        <p data-i18n="proj5Desc">A didactic mini-compiler built with 7 classmates for college: it translates a Portuguese, natural-language-like script into Java through the classic lexical, syntax, semantic, and code generation phases.</p>
-        <div class="tag-row tag-row--mono">
-          <span>Java</span><span>Maven</span><span>Compiler Design</span>
-        </div>
-      </div>
-    </div>
+  <section id="contact" class="page section contact">
+    <h2 class="section-title"><span class="section-num" aria-hidden="true">3</span> <span data-i18n="contactTitle">Contact</span></h2>
+    <p class="contact-line" data-i18n="contactLine">Looking for a mid-level role in AI. The best way to reach me is LinkedIn.</p>
+    <p class="hero-links">
+      <a href="https://www.linkedin.com/in/lhgomes/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/lhgomesdev" target="_blank" rel="noopener">GitHub ↗</a>
+    </p>
   </section>
 
 </main>
 
-<footer class="footer">
-  <div class="footer-links">
-    <a href="https://github.com/lhgomesdev" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph-fill ph-github-logo"></i></a>
-    <a href="https://www.linkedin.com/in/lhgomes/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
-  </div>
-
+<footer class="footer page">
   <div class="pokemon-row">
     <span class="pokemon-caption" data-i18n="pokemonCaption">a few personal favorites</span>
     <div class="pokemon-sprites">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/260.png" alt="Swampert" loading="lazy" style="animation-delay:0s">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/445.png" alt="Garchomp" loading="lazy" style="animation-delay:.15s">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/785.png" alt="Tapu Koko" loading="lazy" style="animation-delay:.3s">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/725.png" alt="Litten" loading="lazy" style="animation-delay:.45s">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1007.png" alt="Koraidon" loading="lazy" style="animation-delay:.6s">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/651.png" alt="Quilladin" loading="lazy" style="animation-delay:.75s">
+      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/260.png" alt="Swampert" width="64" height="64" loading="lazy">
+      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/445.png" alt="Garchomp" width="64" height="64" loading="lazy">
+      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/785.png" alt="Tapu Koko" width="64" height="64" loading="lazy">
+      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/725.png" alt="Litten" width="64" height="64" loading="lazy">
+      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1007.png" alt="Koraidon" width="64" height="64" loading="lazy">
+      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/651.png" alt="Quilladin (shiny)" width="64" height="64" loading="lazy">
     </div>
     <p class="pokemon-copyright" data-i18n="pokemonCopyright">Pokémon sprites © Nintendo / Game Freak / The Pokémon Company. Fan reference only, no affiliation.</p>
   </div>
-
-  <p class="footer-credit">Designed &amp; built by Luiz Henrique Gomes.</p>
+  <p class="footer-credit" data-i18n="footerCredit">Designed and built by hand by Luiz Henrique Gomes. No framework, no build step.</p>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=3"></script>
 </body>
 </html>
