@@ -72,7 +72,9 @@ const translations = {
     contactLine: "Looking for a mid-level role in AI. The best way to reach me is LinkedIn.",
     pokemonCaption: "a few personal favorites",
     pokemonCopyright: "Pokémon sprites © Nintendo / Game Freak / The Pokémon Company. Fan reference only, no affiliation.",
-    footerCredit: "Designed and built by Luiz Henrique Gomes. No framework, no build step."
+    footerCredit: "Designed and built by Luiz Henrique Gomes. Handmade in plain HTML, CSS and JavaScript.",
+    themeToDark: "Switch to dark mode",
+    themeToLight: "Switch to light mode"
   },
   pt: {
     skip: "Pular para o conteúdo",
@@ -147,11 +149,15 @@ const translations = {
     contactLine: "Procurando uma vaga pleno em IA. O melhor jeito de falar comigo é pelo LinkedIn.",
     pokemonCaption: "alguns dos meus favoritos",
     pokemonCopyright: "Sprites de Pokémon © Nintendo / Game Freak / The Pokémon Company. Só referência de fã, sem afiliação.",
-    footerCredit: "Desenhado e construído por Luiz Henrique Gomes. Sem framework, sem build step."
+    footerCredit: "Desenhado e construído por Luiz Henrique Gomes. Feito à mão em HTML, CSS e JavaScript puro.",
+    themeToDark: "Ativar modo escuro",
+    themeToLight: "Ativar modo claro"
   }
 };
 
 const langToggle = document.getElementById('langToggle');
+const themeToggle = document.getElementById('themeToggle');
+const themeMeta = document.querySelector('meta[name="theme-color"]');
 const cards = [...document.querySelectorAll('.card')];
 const filters = [...document.querySelectorAll('.filter')];
 const filterStatus = document.getElementById('filterStatus');
@@ -183,6 +189,7 @@ function setLanguage(next) {
   langToggle.textContent = lang === 'pt' ? 'EN' : 'PT';
   langToggle.setAttribute('aria-label', lang === 'pt' ? 'Read in English' : 'Ler em português');
   localStorage.setItem('lang', lang);
+  updateThemeButton();
   updateStatus();
 }
 
@@ -222,6 +229,20 @@ if (matchMedia('(hover: none)').matches && 'IntersectionObserver' in window) {
   }, { rootMargin: '-35% 0px -35% 0px' });
   cards.forEach(card => io.observe(card));
 }
+
+function updateThemeButton() {
+  const dark = document.documentElement.dataset.theme === 'dark';
+  themeToggle.textContent = dark ? '☀︎' : '☾';
+  themeToggle.setAttribute('aria-label', t(dark ? 'themeToLight' : 'themeToDark'));
+  themeMeta.content = dark ? '#14120f' : '#f5efe3';
+}
+
+themeToggle.addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  localStorage.setItem('theme', next);
+  updateThemeButton();
+});
 
 langToggle.addEventListener('click', () => setLanguage(lang === 'en' ? 'pt' : 'en'));
 

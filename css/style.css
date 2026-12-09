@@ -15,7 +15,20 @@
   --measure: 64ch;
   --page: 1160px;
   --ease: cubic-bezier(0.2, 0, 0, 1);
+  color-scheme: light;
 }
+
+/* Modo escuro: mesma tinta quente, invertida */
+:root[data-theme="dark"] {
+  --paper: #14120f;
+  --paper-deep: #24201b;
+  --ink: #ede6d8;
+  --ink-soft: #b3a898;
+  --rule: #2f2a24;
+  --pen: #ff7b6b;
+  color-scheme: dark;
+}
+body { transition: background-color 0.3s, color 0.3s; }
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -64,6 +77,7 @@ a:hover { color: var(--pen); }
   padding: 0.15rem 0.5rem; cursor: pointer;
 }
 .lang-btn:hover { background: var(--ink); color: var(--paper); }
+.theme-btn { min-width: 2rem; font-family: var(--sans); }
 @media (max-width: 560px) { .topbar-nav a { display: none; } }
 
 /* ---------- hero ---------- */
@@ -71,12 +85,18 @@ a:hover { color: var(--pen); }
 
 .eyebrow { font: 500 0.85rem var(--mono); color: var(--ink-soft); margin: 0 0 1.25rem; }
 
-.hero-title {
-  font: 400 clamp(2.6rem, 7vw, 5.4rem)/1.02 var(--serif);
+.hero-name {
+  font: 600 clamp(2.8rem, 8.5vw, 6.2rem)/1 var(--serif);
   font-variation-settings: "opsz" 144;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
+  margin: 0 0 1.25rem;
+}
+
+.hero-title {
+  font: 400 clamp(1.4rem, 3.2vw, 2.2rem)/1.25 var(--serif);
+  color: var(--ink-soft);
   margin: 0 0 2rem;
-  max-width: 16ch;
+  max-width: 30ch;
 }
 
 /* Animação de entrada: um traço sublinha a frase que resume o trabalho. */

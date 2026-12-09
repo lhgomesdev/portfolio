@@ -13,7 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=5">
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
+<link rel="stylesheet" href="css/style.css?v=6">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 </head>
 <body>
@@ -26,6 +27,7 @@
     <a href="#work" data-i18n="navWork">Projects</a>
     <a href="#about" data-i18n="navAbout">About</a>
     <a href="#contact" data-i18n="navContact">Contact</a>
+    <button id="themeToggle" class="lang-btn theme-btn" type="button" aria-label="Switch to dark mode"></button>
     <button id="langToggle" class="lang-btn" type="button" aria-label="Ler em português">PT</button>
   </nav>
 </header>
@@ -34,14 +36,15 @@
 
   <section id="top" class="hero wrap">
     <p class="eyebrow" data-i18n="heroEyebrow">AI Developer at Gentrop</p>
-    <h1 class="hero-title">
-      <span data-i18n="heroLine1">I build AI agents</span><br>
+    <h1 class="hero-name">Luiz Henrique Gomes</h1>
+    <p class="hero-title">
+      <span data-i18n="heroLine1">I build AI agents</span>
       <span data-i18n="heroLine2">that</span>
       <span class="pen">
         <span data-i18n="heroLine3">explain themselves.</span>
         <svg class="pen-stroke" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 14 C 60 6, 120 18, 180 10 S 270 6, 298 12"/></svg>
       </span>
-    </h1>
+    </p>
     <p class="hero-bio" data-i18n="heroBio">I work with generative AI in production: agents, MCP servers, LLM orchestration and RAG on Google Cloud. I like systems where the important decisions are made by rules you can verify, and where every answer can tell you <em>why</em>.</p>
     <p class="hero-links">
       <a href="https://www.linkedin.com/in/lhgomes/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -176,7 +179,7 @@ pareceres com fato sem evidência: 0<span class="cursor">▋</span></code></pre>
         </div>
       </article>
 
-      <article class="card" data-tags="web fun" style="--c-bg:#f0c850; --c-ink:#050505; --c-accent:#050505;">
+      <article class="card" data-tags="web fun" style="--c-bg:#0a0a0a; --c-ink:#f0c850; --c-accent:#f0c850;">
         <div class="fx fx-siren" aria-hidden="true"></div>
         <div class="card-body">
           <p class="card-kicker" data-i18n="casinoKicker">Calculator · GTA Online</p>
@@ -238,9 +241,9 @@ pareceres com fato sem evidência: 0<span class="cursor">▋</span></code></pre>
     </div>
     <p class="pokemon-copyright" data-i18n="pokemonCopyright">Pokémon sprites © Nintendo / Game Freak / The Pokémon Company. Fan reference only, no affiliation.</p>
   </div>
-  <p class="footer-credit" data-i18n="footerCredit">Designed and built by Luiz Henrique Gomes. No framework, no build step.</p>
+  <p class="footer-credit" data-i18n="footerCredit">Designed and built by Luiz Henrique Gomes. Handmade in plain HTML, CSS and JavaScript.</p>
 </footer>
 
-<script src="js/script.js?v=5"></script>
+<script src="js/script.js?v=6"></script>
 </body>
 </html>
