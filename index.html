@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=7">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 </head>
 <body>
@@ -35,7 +35,7 @@
 <main id="conteudo">
 
   <section id="top" class="hero wrap">
-    <p class="eyebrow" data-i18n="heroEyebrow">AI Developer at Gentrop</p>
+    <p class="eyebrow">AI Developer</p>
     <h1 class="hero-name">Luiz Henrique Gomes</h1>
     <p class="hero-title">
       <span data-i18n="heroLine1">I build AI agents</span>
@@ -184,7 +184,7 @@ pareceres com fato sem evidência: 0<span class="cursor">▋</span></code></pre>
         <div class="card-body">
           <p class="card-kicker" data-i18n="casinoKicker">Calculator · GTA Online</p>
           <h3><a class="card-main" href="https://cassino.lhgomes.dev.br" target="_blank" rel="noopener">DiamondCasinoCalc</a></h3>
-          <p data-i18n="casinoDesc">A planning calculator for the Diamond Casino Heist. Built for my own crew.</p>
+          <p data-i18n="casinoDesc">A planning calculator for the Diamond Casino Heist, built just for fun and to learn.</p>
           <div class="wanted" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
           <ul class="chips"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
           <p class="card-links"><span class="card-cta" data-i18n="openCta">Open ↗</span><a href="https://github.com/lhgomesdev/DiamondCasinoCalc" target="_blank" rel="noopener">GitHub</a></p>
@@ -201,11 +201,17 @@ pareceres com fato sem evidência: 0<span class="cursor">▋</span></code></pre>
         <p data-i18n="aboutP1">I like understanding why an agent answers the way it does, trying different architectures and writing down what I learn. My favorite kind of problem is the one where an AI has to be useful <em>and</em> auditable.</p>
         <p data-i18n="aboutP2">I speak Portuguese (native), English (C1) and some Spanish (A2).</p>
       </div>
-      <ol class="timeline">
-        <li><span class="when" data-i18n="tl1When">now</span><strong data-i18n="tl1What">AI Developer, Gentrop</strong><span data-i18n="tl1Desc">Generative AI in production: MCP servers, agents, LLM orchestration and RAG on GCP.</span></li>
-        <li><span class="when" data-i18n="tl3When">until 2027</span><strong data-i18n="tl3What">B.S. Computer Science, Anhembi Morumbi</strong><span data-i18n="tl3Desc">Expected in the second half of 2027.</span></li>
-        <li><span class="when">2024–2025</span><strong data-i18n="tl2What">Programming instructor, CNA+</strong></li>
-      </ol>
+      <div class="cv">
+        <h3 class="cv-title" data-i18n="expTitle">Experience</h3>
+        <ol class="timeline">
+          <li><span class="when" data-i18n="tl1When">now</span><strong>AI Developer, Gentrop</strong><span data-i18n="tl1Desc">Generative AI in production: MCP servers, agents, LLM orchestration and RAG on GCP.</span></li>
+          <li><span class="when">2024–2025</span><strong data-i18n="tl2What">Programming instructor, CNA+</strong></li>
+        </ol>
+        <h3 class="cv-title" data-i18n="eduTitle">Education</h3>
+        <ol class="timeline">
+          <li><span class="when" data-i18n="eduWhen">expected 2027</span><strong data-i18n="eduWhat">B.S. Computer Science, Anhembi Morumbi</strong><span data-i18n="eduDesc">Studying alongside work.</span></li>
+        </ol>
+      </div>
     </div>
 
     <div class="toolbox">
@@ -213,7 +219,6 @@ pareceres com fato sem evidência: 0<span class="cursor">▋</span></code></pre>
       <p><span class="toolbox-label" data-i18n="toolsAi">AI</span> Google ADK, Vertex AI, Gemini, MCP, LangGraph, RAG, prompt engineering</p>
       <p><span class="toolbox-label" data-i18n="toolsCloud">Cloud & data</span> Google Cloud, BigQuery, Cloud Storage, PostgreSQL, SQLite</p>
       <p><span class="toolbox-label" data-i18n="toolsCode">Code</span> Python, Java, JavaScript, SQL, Spring Boot, Django, FastAPI, Vue</p>
-      <p><span class="toolbox-label" data-i18n="toolsDesk">Off the clock</span> <span data-i18n="toolsDeskText">Pokémon Shield (dex grind &amp; shiny hunting) and Daggerheart sessions.</span></p>
     </div>
   </section>
 
@@ -229,21 +234,9 @@ pareceres com fato sem evidência: 0<span class="cursor">▋</span></code></pre>
 </main>
 
 <footer class="footer wrap">
-  <div class="pokemon-row">
-    <span class="pokemon-caption" data-i18n="pokemonCaption">a few personal favorites</span>
-    <div class="pokemon-sprites">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/260.png" alt="Swampert" width="64" height="64" loading="lazy">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/445.png" alt="Garchomp" width="64" height="64" loading="lazy">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/785.png" alt="Tapu Koko" width="64" height="64" loading="lazy">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/725.png" alt="Litten" width="64" height="64" loading="lazy">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1007.png" alt="Koraidon" width="64" height="64" loading="lazy">
-      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/651.png" alt="Quilladin (shiny)" width="64" height="64" loading="lazy">
-    </div>
-    <p class="pokemon-copyright" data-i18n="pokemonCopyright">Pokémon sprites © Nintendo / Game Freak / The Pokémon Company. Fan reference only, no affiliation.</p>
-  </div>
-  <p class="footer-credit" data-i18n="footerCredit">Designed and built by Luiz Henrique Gomes. Handmade in plain HTML, CSS and JavaScript.</p>
+  <p>© 2026 Luiz Henrique Gomes</p>
 </footer>
 
-<script src="js/script.js?v=6"></script>
+<script src="js/script.js?v=7"></script>
 </body>
 </html>

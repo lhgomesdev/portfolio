@@ -339,6 +339,8 @@ a:hover { color: var(--pen); }
 .about-text p { margin: 0 0 1rem; max-width: var(--measure); }
 .about-text em { font-family: var(--serif); }
 
+.cv-title { font: 500 0.8rem var(--mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-soft); margin: 0 0 1rem; }
+.timeline + .cv-title { margin-top: 1rem; }
 .timeline { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--ink); }
 .timeline li { position: relative; padding: 0 0 1.5rem 1.4rem; display: grid; gap: 0.15rem; }
 .timeline li::before {
@@ -357,9 +359,5 @@ a:hover { color: var(--pen); }
 /* ---------- contato e rodapé ---------- */
 .contact-line { font: 400 clamp(1.3rem, 3vw, 1.7rem)/1.35 var(--serif); max-width: 40ch; margin: 0 0 1.5rem; }
 
-.footer { padding-block: 3rem 4rem; border-top: 1px solid var(--rule); color: var(--ink-soft); font-size: 0.85rem; }
-.pokemon-caption { font: italic 400 1rem var(--serif); color: var(--pen); }
-.pokemon-sprites { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0.5rem 0; }
-.pokemon-sprites img { width: 64px; height: 64px; image-rendering: pixelated; transition: transform 0.3s var(--ease); }
-.pokemon-sprites img:hover { transform: translateY(-6px); }
-.pokemon-copyright, .footer-credit { margin: 0.5rem 0 0; }
+.footer { padding-block: 2rem 3rem; border-top: 1px solid var(--rule); color: var(--ink-soft); font-size: 0.85rem; }
+.footer p { margin: 0; }
