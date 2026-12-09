@@ -215,6 +215,14 @@ cards.forEach((card, i) => {
   });
 });
 
+// Em telas de toque não existe hover: o efeito do card roda enquanto ele está no meio da tela
+if (matchMedia('(hover: none)').matches && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => e.target.classList.toggle('in-view', e.isIntersecting));
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  cards.forEach(card => io.observe(card));
+}
+
 langToggle.addEventListener('click', () => setLanguage(lang === 'en' ? 'pt' : 'en'));
 
 const saved = localStorage.getItem('lang');

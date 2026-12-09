@@ -231,6 +231,77 @@ a:hover { color: var(--pen); }
 .card:hover .die--fear { transform: rotate(14deg); }
 .dice-label { font-size: 0.85rem; opacity: 0.8; }
 
+/* ---------- efeitos temáticos de cada card (rodam no hover, ou ao entrar na tela em touch) ---------- */
+.fx { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+
+/* Pitagoras: contas atravessando o card */
+.fx-numbers { display: flex; flex-direction: column; justify-content: space-around; padding-block: 1rem; opacity: 0; transition: opacity 0.4s; }
+.fx-numbers span {
+  white-space: nowrap; width: max-content;
+  font: 600 1.9rem/1 var(--serif); color: var(--c-accent); opacity: 0.16;
+}
+.card:is(:hover, .in-view) .fx-numbers { opacity: 1; }
+.card:is(:hover, .in-view) .fx-numbers span { animation: slide-r 9s linear infinite; }
+.card:is(:hover, .in-view) .fx-numbers span:nth-child(2) { animation-name: slide-l; animation-duration: 12s; }
+.card:is(:hover, .in-view) .fx-numbers span:nth-child(3) { animation-duration: 7s; }
+@keyframes slide-r { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+@keyframes slide-l { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* lhg-finance: notas caindo */
+.fx-bills span {
+  position: absolute; top: -2.5rem; left: var(--x);
+  width: 3.2rem; height: 1.6rem;
+  display: grid; place-items: center;
+  font: 600 0.75rem var(--mono); color: #d9f99d;
+  background: linear-gradient(135deg, #2f7d4f, #3f9a62);
+  border: 1px solid #86efac; border-radius: 3px;
+  opacity: 0;
+}
+.card:is(:hover, .in-view) .fx-bills span { animation: bill-fall var(--t) linear var(--d) infinite; }
+@keyframes bill-fall {
+  0%   { transform: translateY(0) rotate(0) rotateY(0); opacity: 0; }
+  10%  { opacity: 0.7; }
+  85%  { opacity: 0.7; }
+  100% { transform: translateY(480px) rotate(var(--r)) rotateY(540deg); opacity: 0; }
+}
+
+/* DiamondCasinoCalc: giroflex vermelho e azul + nível de procurado */
+.fx-siren::before, .fx-siren::after { content: ""; position: absolute; inset: -20%; opacity: 0; }
+.fx-siren::before { background: radial-gradient(circle at 15% 0%, rgba(230, 20, 30, 0.7), transparent 60%); }
+.fx-siren::after  { background: radial-gradient(circle at 85% 0%, rgba(20, 70, 240, 0.65), transparent 60%); }
+.card:is(:hover, .in-view) .fx-siren::before { animation: siren 0.7s steps(1) infinite; }
+.card:is(:hover, .in-view) .fx-siren::after  { animation: siren 0.7s steps(1) 0.35s infinite; }
+@keyframes siren { 0% { opacity: 1; } 50% { opacity: 0; } }
+.wanted { display: flex; gap: 0.2rem; font-size: 1.35rem; line-height: 1; }
+.wanted span { color: color-mix(in srgb, var(--c-ink) 22%, transparent); transition: color 0.15s, transform 0.3s var(--ease); }
+.card:is(:hover, .in-view) .wanted span { color: var(--c-ink); transform: scale(1.15); }
+.card:is(:hover, .in-view) .wanted span:nth-child(2) { transition-delay: 0.15s; }
+.card:is(:hover, .in-view) .wanted span:nth-child(3) { transition-delay: 0.3s; }
+.card:is(:hover, .in-view) .wanted span:nth-child(4) { transition-delay: 0.45s; }
+.card:is(:hover, .in-view) .wanted span:nth-child(5) { transition-delay: 0.6s; }
+
+/* Verbbo: o português "compila" para Java */
+.swap { display: grid; }
+.swap > .snippet { grid-area: 1 / 1; transition: opacity 0.35s, transform 0.35s var(--ease), filter 0.35s; }
+.swap-java { opacity: 0; transform: translateY(6px); filter: blur(3px); }
+.card:is(:hover, .in-view) .swap-pt { opacity: 0; transform: translateY(-6px); filter: blur(3px); }
+.card:is(:hover, .in-view) .swap-java { opacity: 1; transform: none; filter: none; transition-delay: 0.15s; }
+
+/* kyc-triage-agent: cursor do terminal */
+.cursor { margin-left: 0.2em; color: var(--c-accent); opacity: 0; }
+.card:is(:hover, .in-view) .cursor { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+
+/* OrangeSentinel: varredura passando pela fila de alertas */
+.card-media { position: relative; }
+.fx-scan {
+  position: absolute; left: 0; right: 0; top: 0; height: 30%; z-index: 1; pointer-events: none;
+  background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--c-accent) 18%, transparent) 85%, var(--c-accent));
+  opacity: 0; transform: translateY(-100%);
+}
+.card:is(:hover, .in-view) .fx-scan { animation: scan 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+@keyframes scan { 0% { transform: translateY(-100%); opacity: 1; } 100% { transform: translateY(340%); opacity: 1; } }
+
 .card[hidden] { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
@@ -238,6 +309,8 @@ a:hover { color: var(--pen); }
   .card, .card-media img, .die, .card-cta { transition: none; }
   .card:hover, .card:focus-within { transform: none; }
   .card:hover .card-media img, .card:hover .die--hope, .card:hover .die--fear { transform: none; }
+  .fx, .fx-scan, .cursor { display: none; }
+  .swap > .snippet, .wanted span { transition: none; }
 }
 
 /* ---------- sobre ---------- */
