@@ -16,9 +16,7 @@ Portfólio pessoal de **Luiz Henrique Gomes**, AI Developer: agentes de IA, auto
 Site estático de página única, sem framework e sem build step: só HTML, CSS e JavaScript puros. Alterna entre
 português e inglês com um i18n próprio em JS (escolhe o idioma pelo navegador e lembra a escolha).
 
-O visual é um "caderno de professor": papel claro, tinta quase preta e uma caneta vermelha usada só onde um professor
-marcaria (anotação na margem, números das seções, o sublinhado do título). É uma referência à minha história: dei
-aula antes de virar dev.
+Os projetos são cards interativos, cada um com a paleta do próprio projeto, com filtro por categoria.
 
 ## Stack
 
