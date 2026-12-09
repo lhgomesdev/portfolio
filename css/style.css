@@ -66,7 +66,9 @@ a:hover { color: var(--pen); }
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--rule);
 }
-.topbar-name { font: 600 1.05rem var(--serif); text-decoration: none; }
+.topbar-name { font: 600 1.05rem var(--serif); text-decoration: none; transition: opacity 0.3s, transform 0.3s var(--ease), visibility 0.3s; }
+/* O nome só sobe para a barra depois que o nome grande do topo sai da tela */
+.js .topbar:not(.show-name) .topbar-name { opacity: 0; transform: translateY(8px); visibility: hidden; }
 .topbar-nav { display: flex; align-items: baseline; gap: 1.25rem; font-size: 0.95rem; }
 .topbar-nav a { text-decoration: none; color: var(--ink-soft); }
 .topbar-nav a:hover { color: var(--pen); }
@@ -326,6 +328,7 @@ a:hover { color: var(--pen); }
 
 @media (prefers-reduced-motion: reduce) {
   .pen-stroke path { animation: none; stroke-dashoffset: 0; }
+  .topbar-name { transition: none; }
   .card, .card-media img, .die, .card-cta { transition: none; }
   .card:hover, .card:focus-within { transform: none; }
   .card:hover .card-media img, .card:hover .die--hope, .card:hover .die--fear { transform: none; }

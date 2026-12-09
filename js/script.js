@@ -234,6 +234,14 @@ themeToggle.addEventListener('click', () => {
   updateThemeButton();
 });
 
+const topbar = document.querySelector('.topbar');
+const heroName = document.querySelector('.hero-name');
+if ('IntersectionObserver' in window) {
+  new IntersectionObserver(([e]) => topbar.classList.toggle('show-name', !e.isIntersecting), { rootMargin: '-60px 0px 0px 0px' }).observe(heroName);
+} else {
+  topbar.classList.add('show-name');
+}
+
 langToggle.addEventListener('click', () => setLanguage(lang === 'en' ? 'pt' : 'en'));
 
 const saved = localStorage.getItem('lang');
